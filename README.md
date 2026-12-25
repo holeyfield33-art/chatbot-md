@@ -8,7 +8,7 @@ Designed for people who understand their business but do not need to write code.
 
 1. Read [SETUP.md](SETUP.md).
 2. Open this repository as a dedicated project in a capable AI agent.
-3. Give the agent the setup prompt from that guide.
+3. Give the agent the setup prompt from that guide and ask it to read [the skill](chatbot-md/SKILL.md) and [instructor](INSTRUCTOR.md).
 4. Review the discovery brief and approve the planned changes.
 5. Verify the chatbot with real questions before embedding it on your website.
 
@@ -18,4 +18,9 @@ Designed for people who understand their business but do not need to write code.
 - [SETUP.md](SETUP.md): setup and maintenance prompts.
 - [STATUS.md](STATUS.md): package and release status.
 
-The validated skill package is pending import. This repository skeleton is not a released or installed skill.
+- [SDLC.md](SDLC.md): original project planning and development workflow.
+- [INSTRUCTOR.md](INSTRUCTOR.md): AI instructor behavior.
+- [chatbot-md/SKILL.md](chatbot-md/SKILL.md): project-local skill.
+- [Beginner guide](chatbot-md/references/GUIDE.md) and [templates](chatbot-md/references/TEMPLATES.md): lesson sequence and test records.
+
+For practice, no SiteGPT access is needed. For live work, use authorized SiteGPT tools and verify plan allowances. The imported files are a private release candidate, not a published skill or a fresh live certification.
