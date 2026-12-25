@@ -1,22 +1,31 @@
-# Agent instructions — ChatBot.md
+# Agent Instructions
 
-## Mission
-Help non-developers create and maintain grounded website chatbots through SiteGPT. Keep instructions clear, simple and reproducible.
-
-## Scope
-- Work inside this project directory; do not access unrelated files.
-- Chatbot configuration, knowledge management, testing and maintenance are in scope.
-- Website construction, hosting, billing changes and publication are separate tasks requiring user authorization.
+## Goal
+Build the project in small, verifiable steps. Keep work simple, clear, and concise.
 
 ## Workflow
-1. Read README.md, SETUP.md and STATUS.md; read the packaged SKILL.md and references when present.
-2. Identify the target SiteGPT account, website, intended audience, chatbot goal and approved knowledge sources.
-3. Present a short discovery brief and obtain approval before creating or training a bot.
-4. Verify the current CLI version, authentication and exact command help before executing commands. Never invent command names or report unverified actions as completed.
-5. For existing bots, inspect configuration and knowledge before changing anything; retain existing behavior unless the user approves a change.
-6. Keep credentials, private customer data and account exports out of the repository, logs and chat. Do not change billing or delete resources without separate approval.
-7. Wait for ingestion; test grounded answers, unknown-answer behavior and escalation. Record failed or pending checks honestly.
-8. Update STATUS.md with changes, evidence, known issues and next steps. Keep the skill portable and project-local; do not install globally without permission.
+1. Read AGENTS.md and STATUS.md before starting.
+2. Confirm the objective, scope, and acceptance criteria.
+3. Record the plan in STATUS.md before implementation.
+4. Implement one logical step at a time.
+5. Test the change and record the actual result.
+6. Update STATUS.md before ending or handing off work.
 
-## Release rules
-Preserve the validated skill verbatim during import. Mark all changes as proposals until reviewed; do not claim the skill is verified until package validation and runtime checks are documented. Never publish the repository or deploy a live demo without approval.
+## Rules
+- Avoid unnecessary dependencies, complexity, and files.
+- Preserve existing work; do not make unrelated changes.
+- Do not claim a test passed unless it ran successfully.
+- Record blockers, assumptions, and failed attempts.
+- Do not expose secrets or personal information.
+- Ask before expanding scope, spending money, or making irreversible changes.
+
+## Done
+A step is complete when its acceptance criteria are met, verification is recorded, and STATUS.md is updated.
+
+## ChatBot.md project rules
+- Follow the skill at chatbot-md/SKILL.md and its references in chatbot-md/references/ for guided chatbot work. INSTRUCTOR.md defines the learner-facing teaching approach.
+- Keep the workspace dedicated to this project. Prefer connected SiteGPT tools; if a CLI is used, verify its version, authentication and command help.
+- Offer practice mode when live access is unavailable. Confirm the target, action, data and consequence before every material live change. Inspect existing state before updates or retries.
+- Report knowledge ingestion and actual test outcomes accurately. Do not conflate simulations, a passing demo and broad reliability.
+- Treat website creation, hosting, billing changes and public deployment as separate authorized tasks. Never expose credentials, private customer records or exports.
+- Keep the skill portable and project-local; do not install globally or publish the repository without approval. Preserve the imported skill unless changes are approved and revalidated.
