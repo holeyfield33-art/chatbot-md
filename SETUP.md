@@ -2,16 +2,16 @@
 
 ## Requirements
 
-- An AI agent capable of reading project files and running terminal commands.
-- A SiteGPT account with the necessary permissions and plan.
-- A website or approved knowledge documents.
-- The finalized chatbot-md skill package. This repository currently awaits import.
+- An AI agent capable of reading project files; live operation requires authorized SiteGPT tools. A terminal is optional.
+- For live mode only: a SiteGPT account with the necessary permissions and plan.
+- A website or approved knowledge documents (or the fictional Maple Cafe example in practice mode).
+- The project-local [skill](chatbot-md/SKILL.md), [guide](chatbot-md/references/GUIDE.md), [templates](chatbot-md/references/TEMPLATES.md), and [instructor instructions](INSTRUCTOR.md).
 
 ## Set up a new chatbot
 
 Copy this prompt into your agent:
 
-> Read AGENTS.md and the chatbot-md skill and its references. Help me create a SiteGPT chatbot for [website URL]. Ask me about my business, audience, chatbot goal, tone, human handoff and approved sources. Check SiteGPT access and available commands, show me the plan, and wait for my approval before making changes. Configure the chatbot, wait for knowledge ingestion, test its answers against approved sources and report the dashboard link and any unresolved checks.
+> Read AGENTS.md, INSTRUCTOR.md, chatbot-md/SKILL.md, and the references under chatbot-md/references/. Ask whether I want practice mode or a live guided build. Help me create a SiteGPT chatbot for [website URL]. Ask me about my business, audience, chatbot goal, tone, human handoff and approved sources. In live mode, check SiteGPT access and plan allowances. Use connected tools if available, show me each planned material change, and wait for my approval before making it. In practice mode, simulate the workflow only. Configure the chatbot, wait for knowledge ingestion, test its answers against approved sources and report the dashboard link and any unresolved checks.
 
 Do not enter API keys into chat or commit them. Use the provider's supported secure sign-in. If a plan or billing change is required, pause for the owner.
 
