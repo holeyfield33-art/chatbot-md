@@ -50,3 +50,15 @@ Look for a result from the connected SiteGPT tool. Confirm the listed bot is you
 Open the [beginner guide](chatbot-md/references/GUIDE.md) and use the [prompt library](PROMPTS.md) to start, resume, test, or maintain a bot. In practice mode, follow the Maple Cafe example and mark results **SIMULATED**. In live mode, confirm the target and proposed change, then review the actual result before moving on. The [templates](chatbot-md/references/TEMPLATES.md) provide the brief, starter tests, and completion checklist.
 
 Before a website installation, verify that approved knowledge is available, the intended instructions are active, and the required live tests pass. Website installation needs the owner's separate approval. Use the preview and record deployment as **NOT RUN** until the owner approves and verifies installation.
+
+## 5. Risks, limitations and responsibilities
+
+ChatBot.md is a free educational workflow, not a security or compliance product. Its approval prompts are instructions for the AI agent to follow; they are not technical controls that can guarantee an unauthorized action will be blocked. Separate technical enforcement is outside the scope of this free workflow. ChatGPT and SiteGPT account or service charges may still apply.
+
+- The agent may misunderstand a request, select the wrong bot, skip an instruction or report a result incorrectly. Use the narrowest available permissions, check the target and proposed changes yourself, and verify the saved result.
+- Chatbot answers may be incorrect, outdated or inappropriate. Review approved sources, test before publishing, provide a human fallback where appropriate, and retest after changes.
+- Do not upload secrets, private customer information, or material you are not authorized to share. Review what visitors can access, and keep a copy of approved knowledge and instructions before making changes.
+- Live actions and test messages can consume service allowances. Changes may be difficult to undo. Do not authorize spending, deletion, access expansion or public installation without understanding the consequences.
+- The person or business operating the chatbot should review its use, permissions, data handling, answers and website deployment against its own requirements. This guide does not provide legal advice, certify compliance, or guarantee accuracy, safety or suitability for a particular business.
+
+Use practice mode or read-only access when you are unsure. For higher-risk, unattended or sensitive workflows, consider independent technical controls and appropriate professional review before going live.
