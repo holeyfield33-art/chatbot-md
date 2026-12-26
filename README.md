@@ -2,7 +2,11 @@
 
 **Technical preview**
 
-Use ChatGPT Desktop to create and test a SiteGPT chatbot through conversation. Describe what customers ask, review the agent's proposed changes, and verify the bot's answers.
+**Build and manage a business chatbot by talking to ChatGPT.**
+
+ChatBot.md teaches business owners how to use a frontier AI agent to operate existing business software. Describe a customer question in plain language. ChatGPT helps you prepare a change in SiteGPT, waits for your approval and checks the result with you. No programming experience is required.
+
+Your ChatGPT subscription does not include SiteGPT charges. Available models, connections and features depend on your plan, device and workspace settings.
 
 ChatBot.md is a free educational guide. ChatGPT is the operating interface. SiteGPT runs the chatbot and has its own plans, permissions, and charges. Live creation through the integration requires an eligible SiteGPT Growth-or-higher plan on your own account. Practice mode uses fictional examples and works with ChatGPT alone. [ChatGPT pricing](https://chatgpt.com/pricing) · [SiteGPT pricing](https://sitegpt.ai/pricing) · [SiteGPT eligibility](https://sitegpt.ai/docs/developers/authentication#which-plan-applies)
 
@@ -12,7 +16,7 @@ ChatBot.md is a free educational guide. ChatGPT is the operating interface. Site
 
 ### Example: Update and test the Maple Cafe chatbot
 
-This example shows a price update and two answers on the fictional Maple Cafe bot using the SiteGPT browser dashboard. The current workflow requires you to reply with the exact approval code the agent shows. [Setup](SETUP.md) · [Approval rules](chatbot-md/SKILL.md#live-action-gates)
+This historical demo predates the current exact approval procedure. It shows a price update and two answers on the fictional Maple Cafe bot using the SiteGPT browser dashboard. The current workflow requires you to reply with the exact approval code the agent shows. [Setup](SETUP.md) · [Approval rules](chatbot-md/SKILL.md#live-action-gates)
 
 [![SiteGPT dashboard alongside ChatGPT showing the Maple Cafe test results](chatbot-md/references/media/maple-cafe-demo-preview.jpg)](chatbot-md/references/media/maple-cafe-demo.mp4)
 
@@ -26,7 +30,7 @@ This example shows a price update and two answers on the fictional Maple Cafe bo
 
 1. **Get the files.** On GitHub, select **Code → Download ZIP** and extract the folder, or clone the repository if you already use Git.
 2. **Open the entire folder in ChatGPT Desktop.** Select the **Codex** view and follow the [setup guide](SETUP.md#1-get-the-project-files-into-chatgpt).
-3. **Choose practice or live.** For live work, use the Windows local token connection or the browser-approved plugin and run the read-only check before requesting a change. [Connect and verify SiteGPT](SETUP.md#2-connect-sitegpt-for-live-work)
+3. **Choose practice or live.** For live work, choose the official SiteGPT plugin where available, the experimental Windows connector or an authorized dashboard session and run the read-only check before requesting a change. [Connect and verify SiteGPT](SETUP.md#2-connect-sitegpt-for-live-work)
 4. **Start with one task.** Paste the [first-session prompt](PROMPTS.md#start-a-first-session) to build a new bot, or use the [read-only inspection prompt](PROMPTS.md#inspect-an-existing-chatbot) to review one you already have.
 
 ## What you can do
@@ -48,3 +52,9 @@ This example shows a price update and two answers on the fictional Maple Cafe bo
 | [Chatbot planning guide](PLAN.md) | Plan what your bot should do and how you will test it. |
 
 Website installation, hosting, and ongoing website work are separate.
+
+## License and security
+
+The [MIT license](LICENSE) covers original ChatBot.md materials. Third-party logos, screenshots and software remain subject to their owners’ terms.
+
+[Report a vulnerability privately through GitHub Security](https://github.com/holeyfield33-art/chatbot-md/security/advisories/new). Describe the affected version and how to reproduce the issue with fictional data. Keep credentials and customer information out of reports and public issues.

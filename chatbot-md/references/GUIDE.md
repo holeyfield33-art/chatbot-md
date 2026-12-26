@@ -98,6 +98,16 @@ Start with the dashboard preview. When the required tests pass and the website o
 
 In SiteGPT, open **Chat History** in the bot's sidebar. Start with **Attention** or feedback from the **Dashboard**. Choose one wrong or unanswered question and write down the expected answer and where it should come from. If you cannot view that data, use the [test record](TEMPLATES.md#test-record) to track questions from manual review. [SiteGPT guide to reviewing conversations](https://sitegpt.ai/docs/guides/monitor/review-conversations)
 
+### How to recover a previous version
+
+1. Before editing knowledge or instructions, read the complete current text and confirm which instructions are active. Save a private copy with the date and version. Record only safe version labels in your test record. If you cannot verify the original, pause.
+2. Review the smallest change that solves the problem. Approve its exact code before saving. Reopen the saved item and check processing or activation.
+3. If a save fails or times out, inspect what actually changed before doing anything else. Avoid repeating the save. If you cannot tell what happened, stop and ask the owner for help.
+4. If restoration is needed, compare the saved copy with the current text so you preserve unrelated updates. Review the full restoration and approve it with a new code. Approve any separate activation individually.
+5. Read back the restored content, confirm processing and the active version, then approve and repeat the affected tests. Record the results and any checks still outstanding.
+
+### Example correction
+
 For example, compare outdated Friday hours with the approved source. Review the replacement and approve its exact reference before saving. Verify the updated source, then approve a separate retest for Friday and a related case such as Sunday closure. If the source is correct, review the active instructions. [SiteGPT guide to fixing a wrong answer](https://sitegpt.ai/docs/guides/answers/fix-a-wrong-answer)
 
 **Check:** Your notes show the issue, approved correction, and result of the retest.

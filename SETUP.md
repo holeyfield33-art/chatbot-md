@@ -18,11 +18,23 @@ Keep `STATUS.md` in the root of your project copy, beside this file. When an age
 
 ## 2. Connect SiteGPT for live work
 
-The Windows Desktop route uses a local SiteGPT MCP server. The browser-approved plugin is an alternate connection. Both require an existing SiteGPT account with qualifying Growth-or-higher access. To create a new bot through the integration, **your own account** must qualify, own the creation permission, and have an available slot. [SiteGPT plan and role rules](https://sitegpt.ai/docs/developers/authentication#which-plan-applies)
+Choose one authorized method. Start with the official plugin if your workspace supports it. The plugin and local MCP require [qualifying SiteGPT API access](https://sitegpt.ai/docs/developers/authentication#which-plan-applies) through your own Growth-or-higher plan or the account that owns an existing bot. Creating a bot through either integration requires your own eligible plan, creation access and a free slot. A dashboard session has its own account and role checks.
+
+### Official SiteGPT plugin
+
+1. Open the [official SiteGPT plugin in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6a5f37c3468c81918c978e653fb84783) and select **Install plugin**.
+2. Sign in to the intended SiteGPT account on its browser approval page. Review **Access**, chatbot access, and **Advanced permissions**. Start with **Read only** for inspection; grant live change access only when you need it and understand what the approval page allows.
+3. Select **Connect** when the access is correct. Return to ChatGPT and select SiteGPT in a conversation and model that support the plugin in your workspace. If offered, mention SiteGPT with **@** or select it from the available apps.
+
+This browser approval is the official plugin route. It does not require pasting a token into a conversation.
+
+[Official ChatGPT connection steps](https://sitegpt.ai/docs/developers/mcp#connect-the-remote-server) · [Token and credential reference](https://sitegpt.ai/docs/developers/authentication) · [ChatGPT connected apps](https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt)
 
 ### Windows Desktop with a private token
 
-1. Ask your local agent or a trusted administrator to set up Node.js 22 or later and install the SiteGPT connection component in `%LOCALAPPDATA%\ChatBot.md`. They can use this one-time PowerShell command:
+**Experimental.** This route still needs a complete Windows Desktop check. Use it only if you have a local Codex conversation with MCP settings and the owner has approved local setup.
+
+1. Ask a trusted administrator to set up Node.js 22 or later and install the SiteGPT connection component in `%LOCALAPPDATA%\ChatBot.md`. They can use this one-time PowerShell command:
 
    ```powershell
    npm.cmd install --prefix (Join-Path $env:LOCALAPPDATA 'ChatBot.md') --save-exact --ignore-scripts @sitegpt/cli@0.13.0
@@ -38,15 +50,18 @@ The Windows Desktop route uses a local SiteGPT MCP server. The browser-approved 
 4. In ChatGPT Desktop, open **Settings → MCP servers → Add server**. MCP is how ChatGPT connects to tools such as SiteGPT. Name the server `sitegpt-local`, choose **STDIO**, and use `node` as the command (or the full path to `node.exe` if needed). Add the full path to the project's [connection file](tools/sitegpt-mcp.mjs) as one argument, even if the path contains spaces. Save and **Restart**, then open a local Codex conversation in the project. [Desktop MCP settings](https://learn.chatgpt.com/docs/extend/mcp#connect-codex-to-an-mcp-server)
 5. Run the [read-only check](#3-check-the-connection). The connection uses the private token file. Keep the token out of chat, attachments, MCP settings, and the repository. If the file is missing or blank, fix it locally. If a token was exposed, revoke it in SiteGPT and review recent activity.
 
-### Alternative: browser-approved SiteGPT plugin
+### Authorized dashboard assistance
 
-1. Open the [official SiteGPT plugin in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6a5f37c3468c81918c978e653fb84783) and select **Install plugin**.
-2. Sign in to the intended SiteGPT account on its browser approval page. Review **Access**, chatbot access, and **Advanced permissions**. Start with **Read only** for inspection; grant live change access only when you need it and understand what the approval page allows.
-3. Select **Connect** when the access is correct. Return to ChatGPT and select SiteGPT in a conversation and model that support the plugin in your workspace. If offered, mention SiteGPT with **@** or select it from the available apps.
+1. Sign in to [SiteGPT](https://sitegpt.ai/) yourself. Keep passwords and verification codes private. Use browser control only if your ChatGPT session offers it and your workspace allows it. Otherwise you can follow the steps yourself with ChatGPT guiding you.
+2. Open the chatbot list. Confirm the account, bot name and ID, your role and the limits for this task. Stop if any required detail is unclear. Never use the dashboard to bypass API permissions, account restrictions, workspace policies or approval.
+3. Agree who will click. Review the exact change and its consequences in the [approval block](chatbot-md/SKILL.md#live-action-gates). Reply with the matching code before a save, a separate activation or a live test. Each action requires a fresh code. Only the agreed person or agent performs it once.
+4. Reopen the item to verify the saved value or read the actual reply. Record who checked it. Label anything the agent could not inspect as learner-reported. If a save is uncertain, inspect before proposing a new action.
 
-This browser approval is the official plugin route. It does not require pasting a token into a conversation.
+### Keep the connection private
 
-[Official ChatGPT connection steps](https://sitegpt.ai/docs/developers/mcp#connect-the-remote-server) · [Token and credential reference](https://sitegpt.ai/docs/developers/authentication) · [ChatGPT connected apps](https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt)
+During routine chatbot work, never modify the connection script, change MCP settings, install, replace or update connection software, or read, display, copy, transmit or edit the private credential file. Never expand permissions or switch methods to bypass restrictions. If troubleshooting requires any of these steps, stop and explain the separate setup or maintenance task for the owner to approve. The owner handles credentials privately.
+
+Keeping credentials outside the folder reduces accidental sharing. An agent with unrestricted file access could still reach them. The project's `.gitignore` helps prevent accidental commits but cannot restrict access or protect files already tracked by Git.
 
 ### Choose the access you need
 
@@ -72,10 +87,10 @@ If you need to change or remove a grant, open **Agents → MCP connections** in 
 Start by asking ChatGPT:
 
 ```text
-List my SiteGPT chatbots.
+Use only my selected connection. Check the account and list accessible chatbots read-only. Report available slots only if verified. Do not display secrets, change anything or send messages.
 ```
 
-Look for an actual SiteGPT result from the selected, authorized integration. If you chose a local token connection, ask the agent to identify its supported interface without displaying the token. Match the intended bot by name and ID, and confirm that it belongs to the right account. A successful read does not prove that creation, updates or test messages are allowed. An empty list may reflect access restrictions rather than an empty account. Ask the owner to confirm the intended account, chatbot access and available capacity before proposing creation.
+Look for an actual SiteGPT result from the selected integration or the signed-in dashboard. If you chose a local token connection, ask the agent to identify its supported interface without displaying the token. Match the intended bot by name and ID, and confirm that it belongs to the right account. A successful read does not prove that creation, updates or test messages are allowed. An empty list may reflect access restrictions rather than an empty account. Ask the owner to confirm the intended account, chatbot access and available capacity before proposing creation.
 
 Before the first live action of a session, ask the instructor to check the current official docs and changelog, the connected tools and the relevant permissions. Record the date, source links, intended bot, and access status in your own STATUS.md. If the connection cannot reveal a permission or limit, confirm it on the SiteGPT approval or Agents page; do not ask the agent to test access by making an unapproved change.
 
