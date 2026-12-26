@@ -25,7 +25,7 @@ A learner's step is complete when its acceptance criteria are met and the verifi
 ## ChatBot.md project rules
 - Follow the skill at chatbot-md/SKILL.md and its references in chatbot-md/references/ for guided chatbot work. INSTRUCTOR.md defines the learner-facing teaching approach.
 - Follow the skill's [SiteGPT documentation check](chatbot-md/SKILL.md#check-current-sitegpt-documentation) for live work and when product behavior changes.
-- Keep the workspace dedicated to this project. Prefer connected SiteGPT tools; if a CLI is used, verify its version, authentication and command help.
+- Keep the workspace dedicated to this project. The v1 learner workflow uses ChatGPT with the official SiteGPT connection or a separately authorized secure local integration described in SETUP.md. Do not require learners to write code or use a terminal. Never switch interfaces, accounts or credentials to bypass missing authorization.
 - Offer practice mode when live access is unavailable. Confirm the target, action, data and consequence before every material live change. Inspect existing state before updates or retries.
 - Report knowledge ingestion and actual test outcomes accurately. Do not conflate simulations, a passing demo and broad reliability.
 - Treat website creation, hosting, billing changes and public deployment as separate authorized tasks. Never expose credentials, private customer records or exports.

@@ -29,7 +29,7 @@ If the current docs, dashboard, or tools differ from this repository's examples,
 
 ## Live action gates
 
-Treat these gates as mandatory for all live work, including resumed sessions and maintenance. Use connected SiteGPT tools only for supported actions and inspect their actual inputs and results. Read-only inspection is allowed for the authorized account and target. Never invent IDs, permissions, results or plan allowances.
+Treat these gates as mandatory for all live work, including resumed sessions and maintenance. Use only the authorized SiteGPT interface described in [SETUP.md](../SETUP.md), through the official ChatGPT connection or a separately configured secure local integration. Inspect actual tools, inputs and results. Never switch interfaces, accounts or credentials to bypass missing tools or permission. Never ask the learner to upload or display a token file. A connection or token restricted to existing bots does not establish new-bot creation access. Check the actual account plan and creation permission first. Read-only inspection is allowed for the authorized account and target. Never invent IDs, permissions, results or plan allowances.
 
 ### 1. Inspect and propose
 
