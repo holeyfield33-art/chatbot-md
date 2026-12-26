@@ -4,12 +4,12 @@
 Build the project in small, verifiable steps. Keep work simple, clear, and concise.
 
 ## Workflow
-1. Read AGENTS.md and STATUS.md before starting.
+1. Read AGENTS.md and the project-root STATUS.md before starting.
 2. Confirm the objective, scope, and acceptance criteria.
-3. Record the plan in STATUS.md before implementation.
+3. For a learner's chatbot project, record the plan and success check in their root STATUS.md before acting. Keep the distributed template ready for the next learner.
 4. Implement one logical step at a time.
 5. Test the change and record the actual result.
-6. Update STATUS.md before ending or handing off work.
+6. Update the learner's STATUS.md before ending or handing off work. If your chat cannot write project files, return the complete updated Markdown for the learner to save.
 
 ## Rules
 - Avoid unnecessary dependencies, complexity, and files.
@@ -20,10 +20,11 @@ Build the project in small, verifiable steps. Keep work simple, clear, and conci
 - Ask before expanding scope, spending money, or making irreversible changes.
 
 ## Done
-A step is complete when its acceptance criteria are met, verification is recorded, and STATUS.md is updated.
+A learner's step is complete when its acceptance criteria are met and the verification and next action are recorded in their STATUS.md.
 
 ## ChatBot.md project rules
 - Follow the skill at chatbot-md/SKILL.md and its references in chatbot-md/references/ for guided chatbot work. INSTRUCTOR.md defines the learner-facing teaching approach.
+- Follow the skill's [SiteGPT documentation check](chatbot-md/SKILL.md#check-current-sitegpt-documentation) for live work and when product behavior changes.
 - Keep the workspace dedicated to this project. Prefer connected SiteGPT tools; if a CLI is used, verify its version, authentication and command help.
 - Offer practice mode when live access is unavailable. Confirm the target, action, data and consequence before every material live change. Inspect existing state before updates or retries.
 - Report knowledge ingestion and actual test outcomes accurately. Do not conflate simulations, a passing demo and broad reliability.

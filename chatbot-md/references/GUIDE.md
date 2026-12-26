@@ -4,7 +4,7 @@
 
 ChatGPT guides you through the lessons. SiteGPT runs the chatbot visitors will use. If you create a [ChatGPT project](https://help.openai.com/en/articles/10169521-projects-in-chatgpt), add this guide and [TEMPLATES.md](TEMPLATES.md) as project sources. Add [INSTRUCTOR.md](../../INSTRUCTOR.md) as a source and tell ChatGPT to follow it. You can also attach the three files to a chat.
 
-> Teach me to build my first SiteGPT chatbot, one step at a time. Follow INSTRUCTOR.md and use GUIDE.md and TEMPLATES.md. Ask me whether I want practice mode or a live guided build.
+Follow the [connection steps](../../SETUP.md) if you want to work on a live bot. Paste the [first-session prompt](../../PROMPTS.md#start-a-first-session) into ChatGPT to begin.
 
 - **Practice:** Use the fictional Maple Cafe example. Label actions and sample answers **SIMULATED**. You can complete the lessons without a SiteGPT account.
 - **Live guided build:** Use an authorized SiteGPT connection. Ask the instructor to verify the account, access, and plan allowances before acting. Before each material change, confirm the target bot, the action, the exact data involved, and what will happen.
@@ -106,7 +106,7 @@ For example, if a reply gives outdated Friday hours, compare it with the approve
 
 ## Finish
 
-In ChatGPT, ask the instructor to summarize what you did using the [completion checklist](TEMPLATES.md#completion-checklist) and [test record](TEMPLATES.md#test-record). Record your mode, bot name and verified live ID if applicable, source and instruction versions, test results, deployment status, and any open item.
+In ChatGPT, ask the instructor to summarize what you did using the [completion checklist](TEMPLATES.md#completion-checklist) and [test record](TEMPLATES.md#test-record). Record your mode, bot name and verified live ID if applicable, source and instruction versions, test results, deployment status, and any open item. Save the handoff in your project-root [STATUS.md](../../STATUS.md).
 
 ![ChatGPT handoff for Maple Cafe Practice Bot labeled SIMULATED with live tests and deployment marked NOT RUN](images/guide/finish.png)
 

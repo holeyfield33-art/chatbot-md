@@ -1,26 +1,18 @@
 # ChatBot.md
 
-A practical, agent-assisted workflow for building and maintaining website chatbots with SiteGPT.
-
-Designed for people who understand their business but do not need to write code. The AI agent guides setup, configuration, testing and maintenance. SiteGPT provides the chatbot service; website creation and hosting are separate workflows.
+Build and maintain a website chatbot by talking through your business needs in ChatGPT. Start with what customers ask and what the bot should be allowed to do. ChatGPT guides you and can use connected SiteGPT tools for approved changes. SiteGPT runs the bot visitors use. The workflow requires no coding.
 
 ## Start here
 
-1. Read [SETUP.md](SETUP.md).
-2. Open this repository as a dedicated project in a capable AI agent.
-3. Give the agent the setup prompt from that guide and ask it to read [the skill](chatbot-md/SKILL.md) and [instructor](INSTRUCTOR.md).
-4. Review the discovery brief and approve the planned changes.
-5. Verify the chatbot with real questions before embedding it on your website.
+1. Clone the repository or download it as a ZIP.
+2. Follow [SETUP.md](SETUP.md) to bring the project files into your existing ChatGPT account. Connect SiteGPT when you are ready for live work, or start in practice mode.
+3. Copy the [first-session prompt](PROMPTS.md#start-a-first-session) into ChatGPT and follow the [beginner guide](chatbot-md/references/GUIDE.md).
+4. Keep [STATUS.md](STATUS.md) in the project root. Have your agent update it so you can return later and pick up where you left off.
 
-## Repository contents
+## Project files
 
-- [AGENTS.md](AGENTS.md): rules for AI agents working on this repository.
-- [SETUP.md](SETUP.md): setup and maintenance prompts.
-- [STATUS.md](STATUS.md): package and release status.
-
-- [SDLC.md](SDLC.md): original project planning and development workflow.
-- [INSTRUCTOR.md](INSTRUCTOR.md): AI instructor behavior.
-- [chatbot-md/SKILL.md](chatbot-md/SKILL.md): project-local skill.
-- [Beginner guide](chatbot-md/references/GUIDE.md) and [templates](chatbot-md/references/TEMPLATES.md): lesson sequence and test records.
-
-For practice, no SiteGPT access is needed. For live work, use authorized SiteGPT tools and verify plan allowances. The imported files are a private release candidate, not a published skill or a fresh live certification.
+- [SETUP.md](SETUP.md) covers ChatGPT and SiteGPT connection and verification.
+- [PROMPTS.md](PROMPTS.md) contains copyable prompts to build, test, resume, and maintain your chatbot.
+- [STATUS.md](STATUS.md) is the progress template for your project copy.
+- [Beginner guide](chatbot-md/references/GUIDE.md) and [templates](chatbot-md/references/TEMPLATES.md) provide the lessons, chatbot brief, and test record.
+- [AGENTS.md](AGENTS.md), [INSTRUCTOR.md](INSTRUCTOR.md), and [SKILL.md](chatbot-md/SKILL.md) tell the agent how to guide the work.
