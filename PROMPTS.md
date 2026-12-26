@@ -4,7 +4,11 @@ Use these prompts after attaching the project files in [SETUP.md](SETUP.md). For
 
 ## Start a first session
 
-> Read INSTRUCTOR.md, SKILL.md, GUIDE.md, TEMPLATES.md, my latest STATUS.md and AGENTS.md if available. Be my plain-language chatbot coach. Ask my goal, audience and whether I want practice or live. Guide me one step at a time. In practice, use fictional data and label results SIMULATED. For live work, check current SiteGPT docs, changelog, access and limits; record the check date. Follow the approval and readback gates in SKILL.md. Wait for my exact APPROVE CHANGE-... reply before each material live action. Update STATUS.md or return the updated Markdown for me to save.
+> Confirm you can read SETUP.md, AGENTS.md, INSTRUCTOR.md, SKILL.md, GUIDE.md, TEMPLATES.md, and my latest STATUS.md. If any are missing, tell me which ones and keep live work on hold. Ask my goal, audience, and whether I want practice or live. Follow SKILL.md one step at a time, including its current-documentation check, exact approval token, readback, and status updates. Keep practice fictional and mark live actions NOT RUN.
+
+## Create one demo bot
+
+> Read the project instructions and use my authorized SiteGPT connection for a read-only check. Verify the account's creation permission and available capacity and check for an existing Harbor Books Demo bot. If I can create one, propose a bot named Harbor Books Demo with the description “Fictional bookstore chatbot for the ChatBot.md Desktop demo.” Show the skill's exact approval block and wait for my matching reply. Then create it once, read it back in the chatbot list, and record the result. If you cannot verify capacity or permission, mark live creation NOT RUN. Keep this session to creation and readback.
 
 ## Resume a session
 

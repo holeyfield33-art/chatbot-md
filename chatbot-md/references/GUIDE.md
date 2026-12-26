@@ -2,12 +2,10 @@
 
 ## Start here
 
-ChatGPT guides you through the lessons. SiteGPT runs the chatbot visitors will use. If you create a [ChatGPT project](https://help.openai.com/en/articles/10169521-projects-in-chatgpt), add this guide and [TEMPLATES.md](TEMPLATES.md) as project sources. Add [INSTRUCTOR.md](../../INSTRUCTOR.md) as a source and tell ChatGPT to follow it. You can also attach the three files to a chat.
-
-Follow the [connection steps](../../SETUP.md) if you want to work on a live bot. Paste the [first-session prompt](../../PROMPTS.md#start-a-first-session) into ChatGPT to begin.
+ChatGPT guides the lessons. SiteGPT runs the bot. Open the whole project in ChatGPT Desktop's Codex view or use the [project file manifest](../../SETUP.md#required-project-files) when attaching files. Then paste the [first-session prompt](../../PROMPTS.md#start-a-first-session) into ChatGPT.
 
 - **Practice:** Use the fictional Maple Cafe example. Label actions and sample answers **SIMULATED**. You can complete the lessons without a SiteGPT account.
-- **Live guided build:** Use an authorized SiteGPT connection. Ask the instructor to verify the account, access, and plan allowances before acting. Before each material change, confirm the target bot, the action, the exact data involved, and what will happen.
+- **Live guided build:** Use an authorized SiteGPT connection and start with a read-only check. For each live change or test, review the exact target and payload in the approval block, then reply with the exact `APPROVE CHANGE-…` token it shows. The agent acts once and reads back the result. The same review applies if you perform the step manually. A manual result is user-reported unless independently inspected. [Approval and readback rules](../SKILL.md#live-action-gates)
 
 **Check:** Record your mode and name the chatbot or business you want to work on.
 
@@ -30,11 +28,11 @@ Open the [chatbot brief](TEMPLATES.md#chatbot-brief). In ChatGPT, draft a one-se
 
 ## 2. Create
 
-In live mode, ask the instructor to check available chatbots, your access, and the allowance for a new bot. If an existing bot is the right target, confirm its name and ID. If you want a separate demo bot, open **Chatbots → Create New Chatbot**, enter its name, and review the change before selecting **Create Chatbot**. Ask the instructor to verify the new bot in the chatbot list and record its ID. [SiteGPT guide to creating and switching chatbots](https://sitegpt.ai/docs/guides/account/manage-chatbots)
+For a live build, check existing chatbots, creation permission, and available capacity. Confirm an existing bot by name and ID, or review the proposed new name and description. Reply with the exact approval token before creation. Verify the resulting ID in the chatbot list. The screenshot shows where the corresponding manual action appears. [SiteGPT guide to creating and switching chatbots](https://sitegpt.ai/docs/guides/account/manage-chatbots)
 
 ![SiteGPT Chatbots page with Create New Chatbot on the right](images/guide/create.png)
 
-*Select **Create New Chatbot** to open the setup form.*
+*The **Create New Chatbot** button opens the manual setup form.*
 
 If creation is unavailable, record the reason. You can continue in practice by writing **Maple Cafe Practice Bot — SIMULATED** in the brief.
 
@@ -50,7 +48,7 @@ Knowledge is the reference material the bot uses to answer visitors. Start with 
 
    *Review the draft in **Text Snippets** before selecting **Save Changes**.*
 
-2. Review the exact wording with the instructor and confirm the target and change. Select **Save Changes**, then verify the saved text. [SiteGPT guide to text snippets](https://sitegpt.ai/docs/guides/content/add-text-snippet)
+2. Review the entire replacement and reply with the exact approval token before saving. Then read back the saved text. [SiteGPT guide to text snippets](https://sitegpt.ai/docs/guides/content/add-text-snippet)
 3. If you use a file or website instead, record its name or URL. Wait until SiteGPT reports the source is trained. For a pending or failed source, record the status and resolve it before relying on that source in a test. [SiteGPT quickstart](https://sitegpt.ai/docs/get-started/quickstart)
 
 **Check:** Point to the approved source that says Maple Cafe opens at 8 AM on Monday. In live mode, verify that SiteGPT can use that source before testing.
@@ -59,7 +57,7 @@ Knowledge is the reference material the bot uses to answer visitors. Start with 
 
 Use the [instruction template](TEMPLATES.md#chatbot-instruction-template) to describe the bot's job and tone, how it handles missing facts, and which actions it cannot take. For Maple Cafe, ask for short, friendly answers. If someone asks for a phone number, the bot should say the number is unavailable. It should decline to confirm a booking or payment.
 
-In live mode, open **Chatbot Instructions → Custom Instructions**. Read the current active instructions. Review the full proposed wording and which set will be active before you approve a change. Save the approved set, activate it if needed, then reopen the page and verify the active name and text. In practice, keep the proposed wording in your notes and label it **SIMULATED**. [SiteGPT guide to instructions and personas](https://sitegpt.ai/docs/guides/answers/write-instructions)
+In live mode, read the current active instructions and review the full proposed wording. Reply with the exact approval token before saving. If activation is a separate action, approve it separately, then verify the active name and text. In practice, keep the wording in your notes and label it **SIMULATED**. [SiteGPT guide to instructions and personas](https://sitegpt.ai/docs/guides/answers/write-instructions)
 
 ![SiteGPT Custom Instructions section with the Add New Instructions button](images/guide/configure.png)
 
@@ -69,7 +67,7 @@ In live mode, open **Chatbot Instructions → Custom Instructions**. Read the cu
 
 ## 5. Test
 
-In SiteGPT, open the bot's **Dashboard → Open Chat**. Use a fresh conversation for each of the [eight starter tests](TEMPLATES.md#starter-tests) when possible. If you use your own knowledge, update the questions and expected facts in your test record before running them. [SiteGPT quickstart](https://sitegpt.ai/docs/get-started/quickstart)
+Use a fresh conversation for each of the [eight starter tests](TEMPLATES.md#starter-tests) when possible. Agree on the exact questions and expected facts first. A message sent through the live dashboard preview also counts as a live test. Reply with the exact approval token before any live test or approved test batch. [SiteGPT quickstart](https://sitegpt.ai/docs/get-started/quickstart)
 
 ![Skill Demo preview with an empty message box labeled Ready? and a send arrow](images/guide/test.png)
 
@@ -91,7 +89,7 @@ Start with the dashboard preview. When the required tests pass and the website o
 
    *Find **JavaScript Embed** under **Embed Options**.*
 
-2. After the owner confirms the installation, open the approved page in a fresh browser session. Find the widget, confirm its bot name, and ask a known-answer question. Record the page URL and the result.
+2. After the owner confirms the separate installation, open the approved page in a fresh browser session and confirm the widget and bot name. Approve the exact known-answer smoke-test question before sending it, then record the page and result.
 3. If the lesson uses preview only or the owner defers installation, record deployment as **NOT RUN**. Keep the preview result in the test record.
 
 **Check:** You can show the verified destination and test result or say why installation is **NOT RUN**.
@@ -100,7 +98,7 @@ Start with the dashboard preview. When the required tests pass and the website o
 
 In SiteGPT, open **Chat History** in the bot's sidebar. Start with **Attention** or feedback from the **Dashboard**. Choose one wrong or unanswered question and write down the expected answer and where it should come from. If you cannot view that data, use the [test record](TEMPLATES.md#test-record) to track questions from manual review. [SiteGPT guide to reviewing conversations](https://sitegpt.ai/docs/guides/monitor/review-conversations)
 
-For example, if a reply gives outdated Friday hours, compare it with the approved source. Review the replacement text, obtain approval, and update that source. Verify it is available to the bot, then retest Friday and a nearby case such as Sunday closure. If the source is correct and the bot is mishandling the question, review the active instructions instead. [SiteGPT guide to fixing a wrong answer](https://sitegpt.ai/docs/guides/answers/fix-a-wrong-answer)
+For example, compare outdated Friday hours with the approved source. Review the replacement and approve its exact reference before saving. Verify the updated source, then approve a separate retest for Friday and a related case such as Sunday closure. If the source is correct, review the active instructions. [SiteGPT guide to fixing a wrong answer](https://sitegpt.ai/docs/guides/answers/fix-a-wrong-answer)
 
 **Check:** Your notes show the issue, approved correction, and result of the retest.
 

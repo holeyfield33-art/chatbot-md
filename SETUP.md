@@ -2,42 +2,49 @@
 
 Package version: [VERSION](VERSION).
 
-Use your existing ChatGPT account to plan, build, and test a website chatbot in plain language. ChatGPT is your guide and agent. SiteGPT runs the chatbot that visitors use. You can start the practice lessons with ChatGPT alone.
-
-**Why ChatBot.md?** This guide teaches the no-code, conversational ChatGPT path. SiteGPT also publishes its own [CLI agent skill](https://sitegpt.ai/agents/sitegpt-cli-skill.md) for agents that operate in a terminal, plus [developer tools and SDKs](https://sitegpt.ai/docs/developers/overview) for building software. Neither a terminal nor programming is required for this guide.
+Use your existing ChatGPT account to plan, create, and test a SiteGPT chatbot in plain language. SiteGPT runs the bot and has separate plan and permission requirements. Practice mode works with ChatGPT alone. [ChatGPT pricing](https://chatgpt.com/pricing) · [SiteGPT pricing](https://sitegpt.ai/pricing)
 
 ## 1. Get the project files into ChatGPT
 
-1. Clone this repository or use **Code → Download ZIP** on GitHub and extract it. Keep the files together so the guide's links and images work.
-2. Open a chat in ChatGPT. For an ongoing project, you can create a ChatGPT project and add the files as sources. Upload or attach these files from your copy:
+1. Clone this repository or use **Code → Download ZIP** and extract it. Keep the whole folder so the skill can find the root files and images.
+2. Open **ChatGPT Desktop**, select **Codex**, and open the extracted project folder. The folder to select contains `SETUP.md` and `AGENTS.md`. [ChatGPT Desktop navigation](https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app)
+3. Paste the [first-session prompt](PROMPTS.md#start-a-first-session). Ask the agent to confirm which files it can read, then choose practice or live mode.
 
-   - [INSTRUCTOR.md](INSTRUCTOR.md)
-   - [SKILL.md](chatbot-md/SKILL.md), [GUIDE.md](chatbot-md/references/GUIDE.md), and [TEMPLATES.md](chatbot-md/references/TEMPLATES.md)
-   - [STATUS.md](STATUS.md)
+### Required project files
 
-3. Paste the [first-session prompt](PROMPTS.md#start-a-first-session). The agent will ask what your chatbot should do, who it serves, and whether you want to practise or work on a live bot.
+The seven files are [SETUP.md](SETUP.md), [AGENTS.md](AGENTS.md), [INSTRUCTOR.md](INSTRUCTOR.md), [SKILL.md](chatbot-md/SKILL.md), [GUIDE.md](chatbot-md/references/GUIDE.md), [TEMPLATES.md](chatbot-md/references/TEMPLATES.md), and [STATUS.md](STATUS.md). Open the whole repository in Codex or provide all seven in the chat. If your project has a file limit, upload the five lesson and status files and paste the contents of `SETUP.md` and `AGENTS.md` into the chat as clearly labeled text. Uploaded files are reference sources. Paste the startup prompt as a message so the agent knows which rules to follow. If the agent cannot read the skill or another required file, use practice while you locate it. [ChatGPT project sources and limits](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
 
 Keep `STATUS.md` in the root of your project copy, beside this file. When an agent can edit that folder, it can update the file directly. If you attached a copy to ChatGPT, save the updated Markdown the agent gives you and replace the old project source or attach the latest copy in your next session. [OpenAI guide to ChatGPT projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
 
 ## 2. Connect SiteGPT for live work
 
-The official ChatGPT connection uses SiteGPT's remote integration (MCP), so ChatGPT can use SiteGPT tools without your installing a local server or writing code. The connection requires an existing SiteGPT account and an eligible Growth-or-higher SiteGPT plan. For an existing chatbot, your own plan or its owner's plan may qualify. To create a new chatbot through the integration, **your own account** must qualify and your role and connection must allow creation. Use practice mode if you cannot meet these requirements. [SiteGPT plan and role rules](https://sitegpt.ai/docs/developers/authentication#which-plan-applies)
+The Windows Desktop route uses a local SiteGPT MCP server. The browser-approved plugin is an alternate connection. Both require an existing SiteGPT account with qualifying Growth-or-higher access. To create a new bot through the integration, **your own account** must qualify, own the creation permission, and have an available slot. [SiteGPT plan and role rules](https://sitegpt.ai/docs/developers/authentication#which-plan-applies)
 
-### Install and approve the connection
+### Windows Desktop with a private token
+
+1. Ask your local agent or a trusted administrator to set up Node.js 22 or later and install the pinned official SiteGPT CLI in `%LOCALAPPDATA%\ChatBot.md`. The helper uses this PowerShell command without a credential:
+
+   ```powershell
+   npm.cmd install --prefix (Join-Path $env:LOCALAPPDATA 'ChatBot.md') --save-exact --ignore-scripts @sitegpt/cli@0.13.0
+   ```
+
+2. In the SiteGPT **Agents** page, personally authorize a token with only the permissions needed. Start with read access. If you intend to create a new bot, verify creation eligibility and capacity first. An owner can separately grant `chatbots:read` and `chatbots:write` for **All accessible chatbots**. A token restricted to particular bot IDs cannot create a new one. Verify the account and usage from read-only tools or the owner's dashboard. Keep destructive, billing, token-management, and unrelated grants off.
+3. Open `%LOCALAPPDATA%\ChatBot.md` in File Explorer. In a local text editor, save `sitegpt.env` in that folder, outside the repository, as plain text. The file must have exactly one line, with your real token replacing the placeholder. In Notepad, use **Save as type → All files** to avoid a hidden `.txt` extension. Close the file before opening ChatGPT, taking screenshots, or recording.
+
+   ```dotenv
+   SITEGPT_API_TOKEN=<paste-your-token-here>
+   ```
+
+4. In ChatGPT Desktop, open **Settings → MCP servers → Add server**. Name it `sitegpt-local`, choose **STDIO**, and use `node` as the command (or the absolute `node.exe` path if needed). Add the absolute path to the repository's [launcher](tools/sitegpt-mcp.mjs) as **one argument**, even if the path contains spaces. Save and **Restart**. Start a local Codex conversation in the project. [Desktop MCP settings](https://learn.chatgpt.com/docs/extend/mcp#connect-codex-to-an-mcp-server)
+5. Run the [read-only check](#3-check-the-connection). The local launcher explicitly reads the private file and supplies the token to the official SiteGPT CLI. Keep the token out of chat, uploads, MCP settings, source control, and recordings. If the file is missing or blank, fix it locally before proceeding. If a token was exposed, revoke it in SiteGPT and review recent activity.
+
+### Alternative: browser-approved SiteGPT plugin
 
 1. Open the [official SiteGPT plugin in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6a5f37c3468c81918c978e653fb84783) and select **Install plugin**.
 2. Sign in to the intended SiteGPT account on its browser approval page. Review **Access**, chatbot access, and **Advanced permissions**. Start with **Read only** for inspection; grant live change access only when you need it and understand what the approval page allows.
 3. Select **Connect** when the access is correct. Return to ChatGPT and select SiteGPT in a conversation and model that support the plugin in your workspace. If offered, mention SiteGPT with **@** or select it from the available apps.
 
 This browser approval is the official plugin route. It does not require pasting a token into a conversation.
-
-### Alternative: a securely configured local API token
-
-If your ChatGPT session can operate a local environment, SiteGPT also supports a separate token-based connection. This is not the same as the browser-approved plugin and is not available in every ChatGPT client. The owner can create a scoped API token in SiteGPT’s **Agents** page, select only the permissions and chatbot access required, and choose an appropriate expiry. Use the secure credential storage or connection mechanism supported by your local environment. A token file must stay outside the project and repository, must not be attached to ChatGPT as a source or message, and must never be displayed, logged, or included in screenshots. If you cannot confirm a secure way to supply the token, stop and use the official plugin or practice mode.
-
-The agent must verify which authorized SiteGPT interface it can actually use with this setup (for example, a supported local MCP connection). Follow the [official authentication reference](https://sitegpt.ai/docs/developers/authentication) and [SiteGPT agent skill](https://sitegpt.ai/agents/sitegpt-cli-skill.md) for a separately authorized technical setup. The learner should not have to write code or run terminal commands. Do not guess tool access, fall back to raw credentials after a connection error, or paste the older Billing-page API key. The same ChatBot.md approval and verification rules apply whichever authorized connection you choose.
-
-If a token was accidentally shared, uploaded or committed, revoke it through SiteGPT, replace it securely if still needed, and check for unauthorized use before resuming.
 
 [Official ChatGPT connection steps](https://sitegpt.ai/docs/developers/mcp#connect-the-remote-server) · [Token and credential reference](https://sitegpt.ai/docs/developers/authentication) · [ChatGPT connected apps](https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt)
 
@@ -76,7 +83,7 @@ Before the first live action of a session, ask the instructor to check the curre
 
 | What you see | What to do |
 | --- | --- |
-| SiteGPT is absent or no tools appear | Complete the browser connection, confirm your ChatGPT workspace and model support the plugin, and retry the read-only check. Use practice mode if unavailable. |
+| SiteGPT is absent or no tools appear | For Desktop, restart the MCP server and check `/mcp` in the local Codex conversation. For the plugin, finish browser approval and confirm the workspace supports it. Use practice while the connection is unavailable. |
 | Approval page fails to return | Confirm the SiteGPT account in the same browser and check whether the browser blocked the approval page. Reconnect if necessary. |
 | `401 TOKEN_NOT_VALID` or another authentication failure | Stop live actions. The connection or token may be invalid, expired or revoked. Reconnect securely; never paste a credential into chat. |
 | `403 TOKEN_SCOPE_NOT_ALLOWED` | A needed permission is missing. Check the returned required scopes and the approved connection. Keep changes blocked until the owner explicitly approves any necessary access. |
@@ -87,7 +94,7 @@ Before the first live action of a session, ask the instructor to check the curre
 | Other `429` usage or message-limit errors | Check the exact code and remaining usage. Pause rather than treating exhausted quota as a temporary rate limit. |
 | Timeout or server error | A save may already have succeeded. Inspect saved state before proposing a fresh approved attempt. |
 | Training is pending or failed | Wait or inspect the failure and propose one correction. Mark dependent tests NOT RUN until content is available. |
-| A policy or workspace restriction prevents an action | Respect the restriction. Use an authorized manual dashboard step only if permitted; do not switch credentials or surfaces to bypass it. |
+| A policy or workspace restriction prevents an action | Stop at the restriction. Use practice mode or have the owner review the limitation independently. |
 
 If the error is unfamiliar, ask for the actual error code and a sanitized explanation, consult the official reference, and stop until the next safe step is clear. Do not send a real visitor message just to test permissions.
 
@@ -99,7 +106,13 @@ Documentation checked December 25, 2026. Product behavior, permission names and 
 
 Open the [beginner guide](chatbot-md/references/GUIDE.md) and use the [prompt library](PROMPTS.md) to start, resume, test, or maintain a bot. In practice mode, follow the Maple Cafe example and mark results **SIMULATED**. In live mode, follow the [approval and readback gates](chatbot-md/SKILL.md#live-action-gates): confirm the target and proposed change, reply with the matching approval token, and review the actual result before moving on. The [templates](chatbot-md/references/TEMPLATES.md) provide the brief, starter tests, and completion checklist.
 
-Before a website installation, verify that approved knowledge is available, the intended instructions are active, and the required live tests pass. Website installation needs the owner's separate approval. Use the preview and record deployment as **NOT RUN** until the owner approves and verifies installation.
+Website installation and maintenance are separate from Desktop onboarding. The setup walkthrough ends at a verified SiteGPT bot.
+
+### Capture the setup and creation demo
+
+1. Do the token setup off-camera. Close the credential editor and unrelated windows. In a clean Codex conversation, use `/mcp` to confirm `sitegpt-local` is connected, then dismiss the menu and run the read-only check. Ask the agent to show only fictional bot names and the number of available slots.
+2. For the setup screenshot, keep the project name, the read-only prompt, and the sanitized result in one frame. On Windows, use **Win+Shift+S** and drag around the chat pane. If you also want to show the `.env` format, use a separate image of the placeholder from this guide. Review at full size for credentials, emails, IDs, private paths, and unrelated chats.
+3. Start the recording after the connection is verified. Paste the [one-bot creation prompt](PROMPTS.md#create-one-demo-bot), show the exact approval block and your matching reply, then show the bot in the read-back list. Crop out the actual bot ID before sharing. If no slot is available, mark live creation **NOT RUN** and record a clearly labeled practice walkthrough or wait for an eligible account with capacity.
 
 ## 5. Risks, limitations and responsibilities
 

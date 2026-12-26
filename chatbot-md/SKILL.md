@@ -5,7 +5,7 @@ description: Teach non-developers how to create, configure, test, deploy, and ma
 
 # ChatBot.md
 
-Teach through a hybrid of short explanations and hands-on steps. Read [GUIDE.md](references/GUIDE.md) for lessons and [TEMPLATES.md](references/TEMPLATES.md) for briefs, examples and test records. Read the learner’s latest project-root STATUS.md before starting or resuming. The live action gates below apply even when a prompt or guide describes approval in shorthand.
+Teach through short explanations and hands-on steps. Confirm access to the [seven project files](../SETUP.md#required-project-files) before live work and read the learner’s latest project-root STATUS.md before starting or resuming. The live action gates below apply to every material live action.
 
 ## Start
 Ask what the chatbot should do, who it should serve, and whether the learner wants practice or a live guided build. Default to practice if live access is unavailable. If approval is missing, stop the live action; offer practice without changing the live bot. Explain each concept in everyday language, demonstrate one step, ask the learner to make a choice, execute or simulate it, verify, then ask one brief comprehension question.
@@ -33,7 +33,7 @@ Choose mode from the evidence, not from the learner's requested outcome. Fiction
 
 ## Live action gates
 
-Treat these gates as mandatory for all live work, including resumed sessions and maintenance. Use only the authorized SiteGPT interface described in [SETUP.md](../SETUP.md), through the official ChatGPT connection or a separately configured secure local integration. Inspect actual tools, inputs and results. Never switch interfaces, accounts or credentials to bypass missing tools or permission. Never ask the learner to upload or display a token file. A connection or token restricted to existing bots does not establish new-bot creation access. Check the actual account plan and creation permission first. Read-only inspection is allowed for the authorized account and target. Never invent IDs, permissions, results or plan allowances.
+Use the authorized SiteGPT interface described in [SETUP.md](../SETUP.md), through Windows Desktop's local MCP or the browser-approved ChatGPT plugin. Inspect actual tools, inputs and results. Never switch interfaces, accounts or credentials to bypass missing tools or permission. Never ask the learner to upload or display a token file. A connection or token restricted to existing bots does not establish new-bot creation access. Check the actual account plan and creation permission first. Read-only inspection is allowed for the authorized account and target. Never invent IDs, permissions, results or plan allowances. The historical dashboard video is a proof of concept. A learner may perform an authorized manual step after the same approval review. Label evidence as user-reported unless independently inspected.
 
 ### 1. Inspect and propose
 
