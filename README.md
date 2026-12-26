@@ -6,13 +6,19 @@ ChatBot.md is a guided, no-code workflow for business owners and teams. Tell Cha
 
 [Get started](SETUP.md) · [Copy a prompt](PROMPTS.md) · [Read the beginner guide](chatbot-md/references/GUIDE.md)
 
-## Demo video
+## Demo videos
 
-> **Video placeholder.** A screen recording will show me prompting ChatGPT to open my SiteGPT bot, review its current setup, propose a change for my approval, and verify the result.
+### Update and test a chatbot with ChatGPT
 
-Here's an example of what you can ask:
+See how I use ChatGPT to inspect the Maple Cafe bot, review a proposed price update, approve the change, and check the new answer in SiteGPT. The demo checks the new hot chocolate price and confirms that the coffee price stays the same.
 
-> Use SiteGPT to find my bot, [bot name]. Check what it knows about our opening hours. Show me exactly what you would change and how you'd test the new answer. Wait for my approval before saving anything.
+[![SiteGPT dashboard alongside ChatGPT showing the Maple Cafe test results](chatbot-md/references/media/maple-cafe-demo-preview.jpg)](chatbot-md/references/media/maple-cafe-demo.mp4)
+
+[Watch the Maple Cafe demo (3:27, MP4)](chatbot-md/references/media/maple-cafe-demo.mp4) · [Try an update prompt](PROMPTS.md#update-the-bots-information)
+
+### Setup walkthrough
+
+A separate video will show how to add the project files to ChatGPT and connect SiteGPT. Follow the written steps in the meantime. [Setup guide](SETUP.md)
 
 ## Get started
 
