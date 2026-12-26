@@ -14,7 +14,7 @@ const media = ['define', 'create', 'add-knowledge', 'configure', 'test', 'deploy
   .map(name => refs + 'images/guide/' + name + '.png');
 media.push(refs + 'media/maple-cafe-demo.mp4', refs + 'media/maple-cafe-demo-preview.jpg');
 const expected = [...required, ...media, 'README.md', 'PLAN.md', 'PROMPTS.md',
-  'LICENSE', 'VERSION', '.gitignore', connector, '.github/workflows/validate.yml',
+  'LICENSE', 'VERSION', '.gitignore', connector,
   '.github/validate.mjs', '.github/connector.test.mjs'];
 const files = git('ls-files', '-z').toString().split('\0').filter(Boolean);
 assert.ok(files.length === expected.length && expected.every(f => files.includes(f)),
