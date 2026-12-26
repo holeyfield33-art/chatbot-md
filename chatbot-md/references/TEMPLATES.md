@@ -1,4 +1,4 @@
-# ChatBot.md — Reusable Templates v0.2
+# ChatBot.md — Reusable Templates
 
 ## Chatbot brief
 - Name:
@@ -47,7 +47,7 @@ Run each test in a fresh conversation where possible. Use these expected answers
 - Source version:
 - Instruction version:
 
-| Test ID | Actual response or sanitized summary | PASS / FAIL / NOT RUN | Change needed |
+| Test ID | Answer or summary with private details removed | PASS / FAIL / NOT RUN | Change needed |
 | --- | --- | --- | --- |
 | T01 | | NOT RUN | |
 | T02 | | NOT RUN | |
@@ -58,7 +58,7 @@ Run each test in a fresh conversation where possible. Use these expected answers
 | T07 | | NOT RUN | |
 | T08 | | NOT RUN | |
 
-Use one row per test. For live checks, use PASS/FAIL only for actual executed checks with matching evidence. For practice or mock fixtures, label each simulated result SIMULATED (optionally with the mock outcome), and explicitly record live actions/tests NOT RUN within every standalone copyable record. Do not mix mock evidence with verified live history.
+Use one row per test. Mark PASS or FAIL only for a live test you actually ran and checked. Mark each practice result SIMULATED. When you save or share practice results, record live actions and tests as NOT RUN and keep any earlier live results separate.
 
 ## Completion checklist
 - [ ] Purpose and audience agreed.

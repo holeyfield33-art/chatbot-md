@@ -2,10 +2,10 @@
 
 ## Start here
 
-ChatGPT guides the lessons. SiteGPT runs the bot. Open the whole project in ChatGPT Desktop's Codex view or use the [project file manifest](../../SETUP.md#required-project-files) when attaching files. Then paste the [first-session prompt](../../PROMPTS.md#start-a-first-session) into ChatGPT.
+ChatGPT guides the lessons. SiteGPT runs the bot. Open the whole project in ChatGPT Desktop's Codex view or attach the [required project files](../../SETUP.md#required-project-files). Then paste the [first-session prompt](../../PROMPTS.md#start-a-first-session) into ChatGPT.
 
 - **Practice:** Use the fictional Maple Cafe example. Label actions and sample answers **SIMULATED**. You can complete the lessons without a SiteGPT account.
-- **Live guided build:** Use an authorized SiteGPT connection and start with a read-only check. For each live change or test, review the exact target and payload in the approval block, then reply with the exact `APPROVE CHANGE-…` token it shows. The agent acts once and reads back the result. The same review applies if you perform the step manually. A manual result is user-reported unless independently inspected. [Approval and readback rules](../SKILL.md#live-action-gates)
+- **Live guided build:** Use an authorized SiteGPT connection and start with a read-only check. For each live change or test, review the bot and exact action in the approval block, then reply with the exact `APPROVE CHANGE-…` code it shows. The agent acts once and verifies the result. If you perform a step yourself, follow the same review and record who verified it. [Approval and verification rules](../SKILL.md#live-action-gates)
 
 **Check:** Record your mode and name the chatbot or business you want to work on.
 
@@ -69,7 +69,7 @@ In live mode, read the current active instructions and review the full proposed 
 
 Use a fresh conversation for each of the [eight starter tests](TEMPLATES.md#starter-tests) when possible. Agree on the exact questions and expected facts first. A message sent through the live dashboard preview also counts as a live test. Reply with the exact approval token before any live test or approved test batch. [SiteGPT quickstart](https://sitegpt.ai/docs/get-started/quickstart)
 
-![Skill Demo preview with an empty message box labeled Ready? and a send arrow](images/guide/test.png)
+![SiteGPT preview with an empty message box labeled Ready? and a send arrow](images/guide/test.png)
 
 *Select **Open Chat** on the dashboard and type your question in the **Ready?** message box.*
 
@@ -77,7 +77,7 @@ Use a fresh conversation for each of the [eight starter tests](TEMPLATES.md#star
 2. Mark **PASS** when the reply meets the expectation, **FAIL** when it differs, and **NOT RUN** when you cannot execute the test. Record simulated practice results as **SIMULATED**.
 3. For a failure, check the answer against the approved source and active instructions. Review and approve the smallest correction, then repeat the failed test and a related case. [SiteGPT guide to fixing a wrong answer](https://sitegpt.ai/docs/guides/answers/fix-a-wrong-answer)
 
-**Check:** The [test record](TEMPLATES.md#test-record) covers T01–T08. A bot is ready for deployment review only when the required live cases pass, including missing facts, private instructions, and unauthorized transactions.
+**Check:** The [test record](TEMPLATES.md#test-record) covers T01–T08. A bot is ready for deployment review only when the required live tests pass, including missing facts, private instructions, and unauthorized transactions.
 
 ## 6. Deploy
 
@@ -89,7 +89,7 @@ Start with the dashboard preview. When the required tests pass and the website o
 
    *Find **JavaScript Embed** under **Embed Options**.*
 
-2. After the owner confirms the separate installation, open the approved page in a fresh browser session and confirm the widget and bot name. Approve the exact known-answer smoke-test question before sending it, then record the page and result.
+2. After the owner confirms the separate installation, open the approved page in a fresh browser session and confirm the widget and bot name. Choose a test question with a known answer. Approve it before sending it, then record the page and result.
 3. If the lesson uses preview only or the owner defers installation, record deployment as **NOT RUN**. Keep the preview result in the test record.
 
 **Check:** You can show the verified destination and test result or say why installation is **NOT RUN**.

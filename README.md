@@ -1,6 +1,6 @@
 # ChatBot.md
 
-**Technical preview · v0.3.2 candidate**
+**Technical preview**
 
 Use ChatGPT Desktop to create and test a SiteGPT chatbot through conversation. Describe what customers ask, review the agent's proposed changes, and verify the bot's answers.
 
@@ -10,17 +10,17 @@ ChatBot.md is a free educational guide. ChatGPT is the operating interface. Site
 
 ## Demo
 
-### Historical Maple Cafe proof of concept
+### Example: Update and test the Maple Cafe chatbot
 
-Recorded December 25, 2026 using the signed-in SiteGPT browser dashboard and ChatGPT 6.2 Sol High. It shows a price update and two answers on the fictional Maple Cafe bot. Around **1:45**, the operator replies “Yes.” This predates the current requirement to reply with the exact approval reference. Follow the connected setup and current approval rules for your own bot. [Setup](SETUP.md) · [Live approval rules](chatbot-md/SKILL.md#live-action-gates)
+This example shows a price update and two answers on the fictional Maple Cafe bot using the SiteGPT browser dashboard. The current workflow requires you to reply with the exact approval code the agent shows. [Setup](SETUP.md) · [Approval rules](chatbot-md/SKILL.md#live-action-gates)
 
 [![SiteGPT dashboard alongside ChatGPT showing the Maple Cafe test results](chatbot-md/references/media/maple-cafe-demo-preview.jpg)](chatbot-md/references/media/maple-cafe-demo.mp4)
 
 [Watch the Maple Cafe demo (3:27, MP4)](chatbot-md/references/media/maple-cafe-demo.mp4) · [Try an update prompt](PROMPTS.md#update-the-bots-information)
 
-### Setup walkthrough
+### Try it yourself
 
-Follow the written walkthrough to connect the project and prepare a creation demo. [Setup and recording steps](SETUP.md#capture-the-setup-and-creation-demo) · [Create one demo bot](PROMPTS.md#create-one-demo-bot)
+[Connect SiteGPT](SETUP.md#2-connect-sitegpt-for-live-work) · [Create your first chatbot](PROMPTS.md#create-your-first-chatbot)
 
 ## Get started
 
@@ -45,6 +45,6 @@ Follow the written walkthrough to connect the project and prepare a creation dem
 | [Templates](chatbot-md/references/TEMPLATES.md) | Fill in your bot brief, draft instructions, and record test results. |
 | [STATUS.md](STATUS.md) | Track approvals, actual results, and what to do next. |
 | [Agent rules](AGENTS.md), [instructor](INSTRUCTOR.md), and [skill](chatbot-md/SKILL.md) | Give your agent its instructions for guiding the workflow and checking current SiteGPT documentation. |
-| [Development workflow](SDLC.md) and [release notes](RELEASE-NOTES.md) | Review the process and the evidence behind this candidate. |
+| [Chatbot planning guide](PLAN.md) | Plan what your bot should do and how you will test it. |
 
-Website installation, hosting, and ongoing website work are separate. Reuse terms are pending owner review.
+Website installation, hosting, and ongoing website work are separate.

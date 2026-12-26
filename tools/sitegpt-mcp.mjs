@@ -40,7 +40,7 @@ async function start() {
   try {
     manifest = JSON.parse(await readFile(path.join(cliDir, 'package.json'), 'utf8'));
   } catch {
-    throw new Error('Install the pinned SiteGPT CLI using SETUP.md.');
+    throw new Error('Install the required SiteGPT connection component using SETUP.md.');
   }
   if (manifest.name !== '@sitegpt/cli' || manifest.version !== cliVersion) {
     throw new Error('The installed SiteGPT CLI does not match the version in SETUP.md.');

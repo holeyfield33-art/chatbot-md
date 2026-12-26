@@ -1,18 +1,18 @@
 # ChatGPT prompts
 
-Use these prompts after attaching the project files in [SETUP.md](SETUP.md). For any live action, ChatGPT must read SKILL.md and follow its live action gates. Reply with the exact approval token it shows only after checking the proposed change. A generic “yes” is not approval. Mark mock/practice evidence SIMULATED and live actions/tests NOT RUN in every copyable status or test record.
+Use these prompts after opening the project files in [SETUP.md](SETUP.md). For any live action, ask ChatGPT to follow the approval rules in SKILL.md. Review the proposed change, then reply with the exact approval code it shows. In practice, mark results SIMULATED and live actions and tests NOT RUN in your status and test notes.
 
 ## Start a first session
 
 > Confirm you can read SETUP.md, AGENTS.md, INSTRUCTOR.md, SKILL.md, GUIDE.md, TEMPLATES.md, and my latest STATUS.md. If any are missing, tell me which ones and keep live work on hold. Ask my goal, audience, and whether I want practice or live. Follow SKILL.md one step at a time, including its current-documentation check, exact approval token, readback, and status updates. Keep practice fictional and mark live actions NOT RUN.
 
-## Create one demo bot
+## Create your first chatbot
 
-> Read the project instructions and use my authorized SiteGPT connection for a read-only check. Verify the account's creation permission and available capacity and check for an existing Harbor Books Demo bot. If I can create one, propose a bot named Harbor Books Demo with the description “Fictional bookstore chatbot for the ChatBot.md Desktop demo.” Show the skill's exact approval block and wait for my matching reply. Then create it once, read it back in the chatbot list, and record the result. If you cannot verify capacity or permission, mark live creation NOT RUN. Keep this session to creation and readback.
+> Help me create a chatbot named [name] that [purpose]. Start by checking my SiteGPT access, available slots, and whether a bot with that name already exists. If I can create it, show the proposed name and description in the approval block and wait for my exact reply. Then create it once and verify that it appears in my chatbot list. If you cannot verify permission or capacity, mark live creation NOT RUN and offer a practice example.
 
 ## Resume a session
 
-> Read SKILL.md, my latest STATUS.md and the guide. Summarize what was verified, what is blocked and one next step. Recheck current SiteGPT state before any live action. Do not reuse old approvals. Follow the skill's approval and readback gates; update STATUS.md or return the updated Markdown.
+> Read SKILL.md, my latest STATUS.md and the guide. Summarize what was verified, what is blocked and one next step. Recheck current SiteGPT state before any live action. Do not reuse old approvals. Follow the skill's approval and verification steps. Update STATUS.md or give me the updated text to save.
 
 ## Check what changed in SiteGPT
 
@@ -28,11 +28,11 @@ Use these prompts after attaching the project files in [SETUP.md](SETUP.md). For
 
 ## Create and configure a live bot
 
-> Read SKILL.md. Use my approved brief. Check access, limits, existing bots and current state. Propose one supported action in the skill's APPROVAL REQUIRED block. Stop until I reply with its exact approval token. Execute once, reread the result and show the actual state. Wait for knowledge processing and verify active instructions before testing. Record each result.
+> Read SKILL.md. Use my approved brief. Check access, limits, existing bots and current state. Propose one supported action in the skill's APPROVAL REQUIRED block. Stop until I reply with its exact approval token. Make the approved change once and show me the saved result. Wait for knowledge processing and verify active instructions before testing. Record each result.
 
 ## Update the bot's information
 
-> Read SKILL.md. My business information changed: [describe change]. Verify [bot name or ID] and compare current approved sources with the new fact. Show the exact addition or replacement in the skill's approval block; preserve unrelated facts. Wait for my matching approval token. Reread the saved source and verify processing. Propose a changed-fact test and a related regression test for separate approval, then record both actual results.
+> Read SKILL.md. My business information changed: [describe change]. Verify [bot name or ID] and compare current approved sources with the new fact. Show the exact addition or replacement in the skill's approval block; preserve unrelated facts. Wait for my matching approval token. Reread the saved source and verify processing. Propose one test of the changed fact and one related test for separate approval. Record both answers.
 
 ## Update how the bot responds
 

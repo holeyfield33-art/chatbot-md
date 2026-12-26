@@ -22,21 +22,21 @@ The Windows Desktop route uses a local SiteGPT MCP server. The browser-approved 
 
 ### Windows Desktop with a private token
 
-1. Ask your local agent or a trusted administrator to set up Node.js 22 or later and install the pinned official SiteGPT CLI in `%LOCALAPPDATA%\ChatBot.md`. The helper uses this PowerShell command without a credential:
+1. Ask your local agent or a trusted administrator to set up Node.js 22 or later and install the SiteGPT connection component in `%LOCALAPPDATA%\ChatBot.md`. They can use this one-time PowerShell command:
 
    ```powershell
    npm.cmd install --prefix (Join-Path $env:LOCALAPPDATA 'ChatBot.md') --save-exact --ignore-scripts @sitegpt/cli@0.13.0
    ```
 
 2. In the SiteGPT **Agents** page, personally authorize a token with only the permissions needed. Start with read access. If you intend to create a new bot, verify creation eligibility and capacity first. An owner can separately grant `chatbots:read` and `chatbots:write` for **All accessible chatbots**. A token restricted to particular bot IDs cannot create a new one. Verify the account and usage from read-only tools or the owner's dashboard. Keep destructive, billing, token-management, and unrelated grants off.
-3. Open `%LOCALAPPDATA%\ChatBot.md` in File Explorer. In a local text editor, save `sitegpt.env` in that folder, outside the repository, as plain text. The file must have exactly one line, with your real token replacing the placeholder. In Notepad, use **Save as type → All files** to avoid a hidden `.txt` extension. Close the file before opening ChatGPT, taking screenshots, or recording.
+3. Open `%LOCALAPPDATA%\ChatBot.md` in File Explorer. In a local text editor, save `sitegpt.env` in that folder, outside the project, as plain text. The file must have exactly one line, with your real token replacing the placeholder. In Notepad, use **Save as type → All files** to avoid a hidden `.txt` extension. Close the file after saving.
 
    ```dotenv
    SITEGPT_API_TOKEN=<paste-your-token-here>
    ```
 
-4. In ChatGPT Desktop, open **Settings → MCP servers → Add server**. Name it `sitegpt-local`, choose **STDIO**, and use `node` as the command (or the absolute `node.exe` path if needed). Add the absolute path to the repository's [launcher](tools/sitegpt-mcp.mjs) as **one argument**, even if the path contains spaces. Save and **Restart**. Start a local Codex conversation in the project. [Desktop MCP settings](https://learn.chatgpt.com/docs/extend/mcp#connect-codex-to-an-mcp-server)
-5. Run the [read-only check](#3-check-the-connection). The local launcher explicitly reads the private file and supplies the token to the official SiteGPT CLI. Keep the token out of chat, uploads, MCP settings, source control, and recordings. If the file is missing or blank, fix it locally before proceeding. If a token was exposed, revoke it in SiteGPT and review recent activity.
+4. In ChatGPT Desktop, open **Settings → MCP servers → Add server**. MCP is how ChatGPT connects to tools such as SiteGPT. Name the server `sitegpt-local`, choose **STDIO**, and use `node` as the command (or the full path to `node.exe` if needed). Add the full path to the project's [connection file](tools/sitegpt-mcp.mjs) as one argument, even if the path contains spaces. Save and **Restart**, then open a local Codex conversation in the project. [Desktop MCP settings](https://learn.chatgpt.com/docs/extend/mcp#connect-codex-to-an-mcp-server)
+5. Run the [read-only check](#3-check-the-connection). The connection uses the private token file. Keep the token out of chat, attachments, MCP settings, and the repository. If the file is missing or blank, fix it locally. If a token was exposed, revoke it in SiteGPT and review recent activity.
 
 ### Alternative: browser-approved SiteGPT plugin
 
@@ -100,19 +100,11 @@ If the error is unfamiliar, ask for the actual error code and a sanitized explan
 
 [SiteGPT connection troubleshooting](https://sitegpt.ai/docs/developers/mcp#troubleshooting) · [MCP errors and limits](https://sitegpt.ai/docs/developers/mcp-tools#errors) · [SiteGPT changelog](https://sitegpt.ai/docs/changelog/overview)
 
-Documentation checked December 25, 2026. Product behavior, permission names and account limits can change; verify at each live session rather than treating this date as account-specific validation. The token path requires its own successful read-only connection check before any live change.
-
 ## 4. Work through one lesson at a time
 
-Open the [beginner guide](chatbot-md/references/GUIDE.md) and use the [prompt library](PROMPTS.md) to start, resume, test, or maintain a bot. In practice mode, follow the Maple Cafe example and mark results **SIMULATED**. In live mode, follow the [approval and readback gates](chatbot-md/SKILL.md#live-action-gates): confirm the target and proposed change, reply with the matching approval token, and review the actual result before moving on. The [templates](chatbot-md/references/TEMPLATES.md) provide the brief, starter tests, and completion checklist.
+Open the [beginner guide](chatbot-md/references/GUIDE.md) and use the [prompt library](PROMPTS.md) to start, resume, or test a bot. In practice mode, follow the Maple Cafe example and mark results **SIMULATED**. In live mode, review the bot and proposed change, reply with the exact approval code, and check the actual result before moving on. [Approval and verification rules](chatbot-md/SKILL.md#live-action-gates) · [Brief and test templates](chatbot-md/references/TEMPLATES.md)
 
 Website installation and maintenance are separate from Desktop onboarding. The setup walkthrough ends at a verified SiteGPT bot.
-
-### Capture the setup and creation demo
-
-1. Do the token setup off-camera. Close the credential editor and unrelated windows. In a clean Codex conversation, use `/mcp` to confirm `sitegpt-local` is connected, then dismiss the menu and run the read-only check. Ask the agent to show only fictional bot names and the number of available slots.
-2. For the setup screenshot, keep the project name, the read-only prompt, and the sanitized result in one frame. On Windows, use **Win+Shift+S** and drag around the chat pane. If you also want to show the `.env` format, use a separate image of the placeholder from this guide. Review at full size for credentials, emails, IDs, private paths, and unrelated chats.
-3. Start the recording after the connection is verified. Paste the [one-bot creation prompt](PROMPTS.md#create-one-demo-bot), show the exact approval block and your matching reply, then show the bot in the read-back list. Crop out the actual bot ID before sharing. If no slot is available, mark live creation **NOT RUN** and record a clearly labeled practice walkthrough or wait for an eligible account with capacity.
 
 ## 5. Risks, limitations and responsibilities
 
