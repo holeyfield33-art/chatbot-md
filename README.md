@@ -1,18 +1,40 @@
 # ChatBot.md
 
-Build and maintain a website chatbot by talking through your business needs in ChatGPT. Start with what customers ask and what the bot should be allowed to do. ChatGPT guides you and can use connected SiteGPT tools for approved changes. SiteGPT runs the bot visitors use. The workflow requires no coding.
+Build and maintain a website chatbot by describing what your business needs in ChatGPT.
 
-## Start here
+ChatBot.md is a guided, no-code workflow for business owners and teams. Tell ChatGPT what customers ask, which information it can use, and when the bot should send someone to your team. With SiteGPT connected, ChatGPT can inspect your bot and make supported changes after you approve them. SiteGPT runs the chatbot your visitors use.
 
-1. Clone the repository or download it as a ZIP.
-2. Follow [SETUP.md](SETUP.md) to bring the project files into your existing ChatGPT account. Connect SiteGPT when you are ready for live work, or start in practice mode.
-3. Copy the [first-session prompt](PROMPTS.md#start-a-first-session) into ChatGPT and follow the [beginner guide](chatbot-md/references/GUIDE.md).
-4. Keep [STATUS.md](STATUS.md) in the project root. Have your agent update it so you can return later and pick up where you left off.
+[Get started](SETUP.md) · [Copy a prompt](PROMPTS.md) · [Read the beginner guide](chatbot-md/references/GUIDE.md)
 
-## Project files
+## Demo video
 
-- [SETUP.md](SETUP.md) covers ChatGPT and SiteGPT connection and verification.
-- [PROMPTS.md](PROMPTS.md) contains copyable prompts to build, test, resume, and maintain your chatbot.
-- [STATUS.md](STATUS.md) is the progress template for your project copy.
-- [Beginner guide](chatbot-md/references/GUIDE.md) and [templates](chatbot-md/references/TEMPLATES.md) provide the lessons, chatbot brief, and test record.
-- [AGENTS.md](AGENTS.md), [INSTRUCTOR.md](INSTRUCTOR.md), and [SKILL.md](chatbot-md/SKILL.md) tell the agent how to guide the work.
+> **Video placeholder.** A screen recording will show me prompting ChatGPT to open my SiteGPT bot, review its current setup, propose a change for my approval, and verify the result.
+
+Here's an example of what you can ask:
+
+> Use SiteGPT to find my bot, [bot name]. Check what it knows about our opening hours. Show me exactly what you would change and how you'd test the new answer. Wait for my approval before saving anything.
+
+## Get started
+
+1. **Get the files.** On GitHub, select **Code → Download ZIP** and extract the folder, or clone the repository if you already use Git.
+2. **Open ChatGPT.** Use your existing account and add the project files listed in the [setup guide](SETUP.md#1-get-the-project-files-into-chatgpt).
+3. **Choose practice or live.** Practice uses the fictional Maple Cafe example and works with ChatGPT alone. Live work requires the SiteGPT plugin, an eligible SiteGPT plan, and permissions for the intended bot. [Connect and verify SiteGPT](SETUP.md#2-connect-sitegpt-for-live-work)
+4. **Start with one task.** Paste the [first-session prompt](PROMPTS.md#start-a-first-session) to build a new bot, or use the [read-only inspection prompt](PROMPTS.md#inspect-an-existing-chatbot) to review one you already have.
+
+## What you can do
+
+- **Define and build.** Turn common customer questions into a chatbot brief, then create a new bot or choose an existing one.
+- **Add knowledge and set boundaries.** Review the approved material, decide how the bot should respond, and verify the active instructions.
+- **Test before publishing.** Check known answers, missing information, and requests the bot should decline or hand off. The website owner approves installation separately.
+- **Maintain the bot.** Review feedback, make one approved correction at a time, and retest. Keep [STATUS.md](STATUS.md) in your project folder so you and your agent can resume from the last verified step.
+
+## Where to find things
+
+| File | When to use it |
+| --- | --- |
+| [SETUP.md](SETUP.md) | Connect ChatGPT with SiteGPT and verify access. |
+| [PROMPTS.md](PROMPTS.md) | Copy a prompt to start, resume, test, or maintain your bot. |
+| [Beginner guide](chatbot-md/references/GUIDE.md) | Follow the illustrated lessons from planning through maintenance. |
+| [Templates](chatbot-md/references/TEMPLATES.md) | Fill in your bot brief, draft instructions, and record test results. |
+| [STATUS.md](STATUS.md) | Track approvals, actual results, and what to do next. |
+| [Agent rules](AGENTS.md), [instructor](INSTRUCTOR.md), and [skill](chatbot-md/SKILL.md) | Give your agent its instructions for guiding the workflow and checking current SiteGPT documentation. |
