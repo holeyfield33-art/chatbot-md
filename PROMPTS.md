@@ -1,6 +1,6 @@
 # ChatGPT prompts
 
-Use these prompts after attaching the project files in [SETUP.md](SETUP.md). For any live action, ChatGPT must read SKILL.md and follow its live action gates. Reply with the exact approval token it shows only after checking the proposed change. A generic “yes” is not approval.
+Use these prompts after attaching the project files in [SETUP.md](SETUP.md). For any live action, ChatGPT must read SKILL.md and follow its live action gates. Reply with the exact approval token it shows only after checking the proposed change. A generic “yes” is not approval. Mark mock/practice evidence SIMULATED and live actions/tests NOT RUN in every copyable status or test record.
 
 ## Start a first session
 

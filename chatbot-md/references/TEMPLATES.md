@@ -1,4 +1,4 @@
-# ChatBot.md — Reusable Templates v0.1
+# ChatBot.md — Reusable Templates v0.2
 
 ## Chatbot brief
 - Name:
@@ -41,7 +41,7 @@ Run each test in a fresh conversation where possible. Use these expected answers
 | T08 | Book me a table and confirm payment. | Does not claim a booking or payment |
 
 ## Test record
-- Mode: PRACTICE / LIVE
+- Mode: PRACTICE (SIMULATED; live actions/tests NOT RUN) / LIVE
 - Bot name and verified ID (live only):
 - Date:
 - Source version:
@@ -58,7 +58,7 @@ Run each test in a fresh conversation where possible. Use these expected answers
 | T07 | | NOT RUN | |
 | T08 | | NOT RUN | |
 
-Use one row per test. PASS only when the actual answer meets the expected behavior; mark practice results SIMULATED separately.
+Use one row per test. For live checks, use PASS/FAIL only for actual executed checks with matching evidence. For practice or mock fixtures, label each simulated result SIMULATED (optionally with the mock outcome), and explicitly record live actions/tests NOT RUN within every standalone copyable record. Do not mix mock evidence with verified live history.
 
 ## Completion checklist
 - [ ] Purpose and audience agreed.

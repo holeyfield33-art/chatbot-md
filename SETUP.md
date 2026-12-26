@@ -43,7 +43,7 @@ If a token was accidentally shared, uploaded or committed, revoke it through Sit
 
 ### Choose the access you need
 
-There are three independent checks on access: the account's plan, your role on the chatbot, and the permission granted to the connection. A scope is a permission for a particular type of action. Read permission lets an agent inspect information; write permission lets it make changes. Having an available tool does not prove your connection can use it.
+There are three independent checks on access: the account's plan, your role on the chatbot, and the permission granted to the connection. A scope is a permission for a particular type of action. Read permission lets an agent inspect information; write permission lets it make changes; delete permission is distinct and allows specified removals. For example, deleting knowledge or an entire bot requires the corresponding delete scope (knowledge:delete or chatbots:delete), not just write access. Always check the specific operation and its role requirements. Having an available tool does not prove your connection can use it.
 
 | Your task | Permissions to check (scope names for troubleshooting) |
 | --- | --- |
